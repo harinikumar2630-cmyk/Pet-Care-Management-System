@@ -1,0 +1,19 @@
+PET CARE & APPOINTMENT MANAGEMENT SYSTEM
+PROJECT PROGRESS RECORD
+
+1. Project topic selected: Pet Care & Appointment Management System.
+2. Planned the main functions for pet details, appointments, vaccination information and record retrieval.
+3. Developed the Python application with a Gradio interface in Google Colab.
+4. Added sample pet data.
+5. Ran the application and entered a pet record.
+6. Saved the record using the application.
+7. Restarted the application and retrieved the saved record using the same Pet ID.
+8. Captured a screenshot of the retrieved record.
+9. Downloaded app.py and sample_data.json for submission.
+
+Current status:
+- Application and sample data: prepared.
+- Save/restart/retrieve demonstration: completed by student.
+- Screenshot: captured by student; attach it to the LMS.
+- Report, test log and progress record: prepared.
+- GitHub repository: student must publish the files in their own GitHub account and copy the repository URL.

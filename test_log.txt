@@ -1,0 +1,16 @@
+PET CARE & APPOINTMENT MANAGEMENT SYSTEM
+TEST LOG
+
+Test workflow: Save a pet record and retrieve it after restarting the Gradio application.
+
+1. Opened and ran the Gradio application.
+2. Entered a pet record and selected Save Record.
+3. Restarted the Gradio application.
+4. Entered the same Pet ID.
+5. Selected Retrieve Record.
+6. The saved record appeared in the application.
+
+Result: PASS (as reported by the student).
+Evidence: Attach the actual screenshot captured from the running application.
+
+Important: Add any separate invalid-input or boundary-value tests only if they were actually performed. Do not claim tests that were not run.

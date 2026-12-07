@@ -1,0 +1,12 @@
+{
+    "PET001": {
+        "owner_name": "Aisha",
+        "pet_name": "Buddy",
+        "pet_type": "Dog",
+        "breed": "Labrador",
+        "age": 3,
+        "care_type": "Vaccination",
+        "care_date": "2026-12-01",
+        "care_details": "Annual vaccination"
+    }
+}
